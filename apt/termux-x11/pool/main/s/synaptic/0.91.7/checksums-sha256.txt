@@ -1,0 +1,4 @@
+fe1eee7e5ff84a7a07464bb4de59603c795c86a2791580c472893fac3a1683a4  synaptic_0.91.7_aarch64.deb
+eb1f199af26d31deb67f98ceec9aee720cc37299f5e7b4e9f88d772b5d614fb5  synaptic_0.91.7_arm.deb
+be7bb16ca8888f4333fac40925aad103581472c4c23aacf8eda6ff297e12efb0  synaptic_0.91.7_i686.deb
+d9dd5319271b089fc0aafaa6137feeb39a69e2ea61d6525122bdeac3efa4fb23  synaptic_0.91.7_x86_64.deb
